@@ -1,0 +1,18 @@
+<div class="container mt-4">
+<h3>Add Employee</h3>
+<form (ngSubmit)="onSubmit()" #f="ngForm">
+<div class="mb-3">
+<label class="form-label">Name</label>
+<input name="name" class="form-control" [(ngModel)]="model.name" required />
+</div>
+<div class="mb-3">
+<label class="form-label">Address</label>
+<input name="address" class="form-control" [(ngModel)]="model.address" />
+</div>
+<div class="mb-3">
+<label class="form-label">Salary</label>
+<input name="salary" type="number" class="form-control" [(ngModel)]="model.salary" required />
+</div>
+<button class="btn btn-primary" [disabled]="f.invalid || saving">Add</button>
+</form>
+</div>

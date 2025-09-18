@@ -1,0 +1,17 @@
+<div class="container mt-4">
+<h3>Employee List</h3>
+<div *ngIf="loading">Loading...</div>
+<table class="table table-striped" *ngIf="!loading">
+<thead>
+<tr><th>Id</th><th>Name</th><th>Address</th><th>Salary</th></tr>
+</thead>
+<tbody>
+<tr *ngFor="let e of employees">
+<td>{{ e.id }}</td>
+<td>{{ e.name }}</td>
+<td>{{ e.address }}</td>
+<td>{{ e.salary | currency }}</td>
+</tr>
+</tbody>
+</table>
+</div>

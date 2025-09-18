@@ -1,0 +1,213 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Madhav Polakampalli\\source\\repos\\CodingAssessment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{485DE7DB-7A36-4C9D-9963-DE3E4E9A6434}|CodingAssessment.csproj|c:\\users\\madhav polakampalli\\source\\repos\\codingassessment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{485DE7DB-7A36-4C9D-9963-DE3E4E9A6434}|CodingAssessment.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{485DE7DB-7A36-4C9D-9963-DE3E4E9A6434}|CodingAssessment.csproj|c:\\users\\madhav polakampalli\\source\\repos\\codingassessment\\services\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{485DE7DB-7A36-4C9D-9963-DE3E4E9A6434}|CodingAssessment.csproj|solutionrelative:services\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{485DE7DB-7A36-4C9D-9963-DE3E4E9A6434}|CodingAssessment.csproj|c:\\users\\madhav polakampalli\\source\\repos\\codingassessment\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{485DE7DB-7A36-4C9D-9963-DE3E4E9A6434}|CodingAssessment.csproj|solutionrelative:services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{485DE7DB-7A36-4C9D-9963-DE3E4E9A6434}|CodingAssessment.csproj|c:\\users\\madhav polakampalli\\source\\repos\\codingassessment\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{485DE7DB-7A36-4C9D-9963-DE3E4E9A6434}|CodingAssessment.csproj|solutionrelative:controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{485DE7DB-7A36-4C9D-9963-DE3E4E9A6434}|CodingAssessment.csproj|c:\\users\\madhav polakampalli\\source\\repos\\codingassessment\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{485DE7DB-7A36-4C9D-9963-DE3E4E9A6434}|CodingAssessment.csproj|solutionrelative:models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{485DE7DB-7A36-4C9D-9963-DE3E4E9A6434}|CodingAssessment.csproj|c:\\users\\madhav polakampalli\\source\\repos\\codingassessment\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{485DE7DB-7A36-4C9D-9963-DE3E4E9A6434}|CodingAssessment.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{485DE7DB-7A36-4C9D-9963-DE3E4E9A6434}|CodingAssessment.csproj|c:\\users\\madhav polakampalli\\source\\repos\\codingassessment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{485DE7DB-7A36-4C9D-9963-DE3E4E9A6434}|CodingAssessment.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF8CC88-403B-42BA-960B-4BD7E3BF66DE}|..\\TestProject1\\TestProject1.csproj|c:\\users\\madhav polakampalli\\source\\repos\\testproject1\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF8CC88-403B-42BA-960B-4BD7E3BF66DE}|..\\TestProject1\\TestProject1.csproj|c:\\users\\madhav polakampalli\\source\\repos\\testproject1\\testproject1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{485DE7DB-7A36-4C9D-9963-DE3E4E9A6434}|CodingAssessment.csproj|c:\\users\\madhav polakampalli\\source\\repos\\codingassessment\\migrations\\20250918105008_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{485DE7DB-7A36-4C9D-9963-DE3E4E9A6434}|CodingAssessment.csproj|solutionrelative:migrations\\20250918105008_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{485DE7DB-7A36-4C9D-9963-DE3E4E9A6434}|CodingAssessment.csproj|c:\\users\\madhav polakampalli\\source\\repos\\codingassessment\\codingassessment.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{485DE7DB-7A36-4C9D-9963-DE3E4E9A6434}|CodingAssessment.csproj|solutionrelative:codingassessment.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\Madhav Polakampalli\\source\\repos\\TestProject1\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "..\\TestProject1\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\Madhav Polakampalli\\source\\repos\\TestProject1\\UnitTest1.cs",
+              "RelativeToolTip": "..\\TestProject1\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T11:01:42.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\Madhav Polakampalli\\source\\repos\\CodingAssessment\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\Madhav Polakampalli\\source\\repos\\CodingAssessment\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAwwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T10:44:43.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Madhav Polakampalli\\source\\repos\\CodingAssessment\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Madhav Polakampalli\\source\\repos\\CodingAssessment\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAuwDoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T10:44:12.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\Madhav Polakampalli\\source\\repos\\CodingAssessment\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "Services\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\Madhav Polakampalli\\source\\repos\\CodingAssessment\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "Services\\EmployeeService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAowBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T10:43:33.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IEmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\Madhav Polakampalli\\source\\repos\\CodingAssessment\\Services\\IEmployeeService.cs",
+              "RelativeDocumentMoniker": "Services\\IEmployeeService.cs",
+              "ToolTip": "C:\\Users\\Madhav Polakampalli\\source\\repos\\CodingAssessment\\Services\\IEmployeeService.cs",
+              "RelativeToolTip": "Services\\IEmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T10:43:13.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Madhav Polakampalli\\source\\repos\\CodingAssessment\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Madhav Polakampalli\\source\\repos\\CodingAssessment\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T10:42:18.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "employee.cs",
+              "DocumentMoniker": "C:\\Users\\Madhav Polakampalli\\source\\repos\\CodingAssessment\\Models\\employee.cs",
+              "RelativeDocumentMoniker": "Models\\employee.cs",
+              "ToolTip": "C:\\Users\\Madhav Polakampalli\\source\\repos\\CodingAssessment\\Models\\employee.cs",
+              "RelativeToolTip": "Models\\employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T10:41:41.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Madhav Polakampalli\\source\\repos\\CodingAssessment\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Madhav Polakampalli\\source\\repos\\CodingAssessment\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-18T10:40:50.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CodingAssessment.csproj",
+              "DocumentMoniker": "C:\\Users\\Madhav Polakampalli\\source\\repos\\CodingAssessment\\CodingAssessment.csproj",
+              "RelativeDocumentMoniker": "CodingAssessment.csproj",
+              "ToolTip": "C:\\Users\\Madhav Polakampalli\\source\\repos\\CodingAssessment\\CodingAssessment.csproj",
+              "RelativeToolTip": "CodingAssessment.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-18T10:47:29.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TestProject1.csproj",
+              "DocumentMoniker": "C:\\Users\\Madhav Polakampalli\\source\\repos\\TestProject1\\TestProject1.csproj",
+              "RelativeDocumentMoniker": "..\\TestProject1\\TestProject1.csproj",
+              "ToolTip": "C:\\Users\\Madhav Polakampalli\\source\\repos\\TestProject1\\TestProject1.csproj",
+              "RelativeToolTip": "..\\TestProject1\\TestProject1.csproj",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAcwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-18T11:08:19.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20250918105008_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Madhav Polakampalli\\source\\repos\\CodingAssessment\\Migrations\\20250918105008_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250918105008_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Madhav Polakampalli\\source\\repos\\CodingAssessment\\Migrations\\20250918105008_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20250918105008_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T10:50:10.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
